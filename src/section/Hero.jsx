@@ -36,7 +36,7 @@ const Hero = () => {
 
 
       <div className='absolute inset-0 overflow-hidden pointer-events-none'>
-        {[...Array(30)].map((_, i) => (
+        {[...Array(50)].map((_, i) => (
           <div key={i} className='absolute w-1.5 h-1.5 rounded-full opactiy-60'
             style={{
               backgroundColor: "#97e0e7",
@@ -83,7 +83,7 @@ const Hero = () => {
                   <ArrowRight className='w-5 h-5' />
                 </Button>
               </a>
-              <a href="./public/Srishti_CV.pdf">
+              <a href="/Srishti_Cv.pdf" target='_blank'>
               <AnimatedBorder >
                 <Download className="w-5 h-5" />
                 View Cv

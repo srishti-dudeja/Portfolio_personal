@@ -57,7 +57,8 @@ const Navbar = () => {
             }}
             className='text-lg text-gray-300 hover:text-white '>{link.label}</a>
           ))}
-          <Button onClick={()=>setIsMobileMenuOpen(false)}>Contact me</Button>
+          <a href="#contact">
+          <Button onClick={()=>setIsMobileMenuOpen(false)} className="w-full">Contact me</Button></a>
         </div>
 
       </div>)}
