@@ -1,8 +1,7 @@
 import { Mail, MapPin, Phone, Send, CheckCircle, AlertCircle } from 'lucide-react'
 import React, { useState } from 'react'
 import Button from '../layout/Button'
-import emailjs from "@emailjs/Browser";
-
+import emailjs from "@emailjs/browser";
 const contactInfo = [
   {
     icon: Mail,
