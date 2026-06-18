@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+@layer base{
+  html{
+    scroll-behavior: smooth;
+  }
+  body{
+    background-color: rgb(19, 19, 28);
+    color:whitesmoke;
+    font-family: 'poppins';
+  }
+  button{
+    cursor: pointer;
+  }
+}
+@layer components{
+  .glass{
+    background-color: color-mix(in srgb , rgb(22, 30, 35) 50%,transparent);
+    backdrop-filter: blur(16px);
+    border: 1px solid color-mix(in srgb ,black 50%,transparent)
+  }
+  .glass-strong{
+    background-color: color-mix(in srgb , rgb(22, 30, 35) 80%,transparent);
+    backdrop-filter: blur(24px);
+    border: 1px solid color-mix(in srgb ,black 80%,transparent)
+  }
+  .glow-text{
+    text-shadow: 0 0 30px color-mix(in srgb, green 50%, transparent)
+  }
+  .glow-border{
+    box-shadow: 0 0 20px color-mix(in srgb, cyan 100%, transparent), inset 0 0 20px color-mix(in srgb, cyan 50%,  transparent)
+  }
+}
+@layer utilites{
+  @keyframes fade-in {
+    from{
+      opacity:0;
+      transform:translateY(20px);
+      filter:blur(10px);
+
+    }
+    to{
+      opactiy:1;
+      transform:translateY(0);
+      filer:blur(0)
+    }
+  }
+  @keyframes marquee {
+    0%{
+      transform:translate(0);
+    }
+    100%{
+      transform:translate(-50%);
+    }
+  }
+  .animate-marquee{
+    animation: marquee 25s linear infinite;
+  }
+  @keyframes dots{
+    0%,100%{
+      transform:translate(0,0);
+
+    }
+    25%{
+       transform:translate(20px,-30px);
+
+    }
+    50%{
+        transform:translate(-15px,-20px);
+
+    }
+    75%{
+       transform:translate(30px,10px);
+
+
+    }
+  }
+  .animate-fade-in{
+    animation: fade-in 0.7s ease-out both;
+  }
+
+  @keyframes animated-border {
+    0% {
+      stroke-dashoffset: 400;
+    }
+    100% {
+      stroke-dashoffset: -550;
+    }
+  }
+
+  .group:hover .animated-border-path {
+    animation: animated-border 0.5s linear infinite;
+  }
+
+  .animated-border:hover {
+    background-color: color-mix(in srgb, #26c4b8 15%, transparent);
+    backdrop-filter: blur(16px);
+    box-shadow: 0 0 20px color-mix(in srgb, #26c4b8 20%, transparent);
+  }
+
+  .timeline-glow {
+    box-shadow: 0 0 40px
+        color-mix(in srgb, cyan 35%, transparent),
+      0 0 80px color-mix(in srgb, blue 25%, transparent);
+  }
+}
